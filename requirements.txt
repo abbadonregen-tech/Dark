@@ -1,0 +1,12 @@
+psutil
+requests
+pillow
+pytelegrambotapi
+browser-cookie3
+pycryptodome
+pywin32
+cryptography
+pynput
+opencv-python
+sounddevice
+scipy
